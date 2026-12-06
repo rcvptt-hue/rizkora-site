@@ -711,3 +711,84 @@
     nav{display:none;}
     .nav-toggle{display:block;}
   }
+
+  /* ═══════════ ZIGGY 8-BIT + RIZKORA LAB ═══════════ */
+  .pix{font-family:'Press Start 2P',monospace;letter-spacing:.02em;line-height:1.6;}
+  .ziggy-stage{position:relative;width:100%;max-width:470px;margin-left:auto;display:flex;flex-direction:column;}
+  .zg-bubble{align-self:flex-end;width:min(310px,74%);position:relative;z-index:2;margin:8px;
+    background:#fff;color:var(--ink);padding:14px 16px 12px;
+    box-shadow:0 -4px 0 0 #fff,0 4px 0 0 #fff,-4px 0 0 0 #fff,4px 0 0 0 #fff,
+      0 -8px 0 0 var(--ink),0 8px 0 0 var(--ink),-8px 0 0 0 var(--ink),8px 0 0 0 var(--ink),
+      -4px -4px 0 0 var(--ink),4px -4px 0 0 var(--ink),-4px 4px 0 0 var(--ink),4px 4px 0 0 var(--ink);
+    filter:drop-shadow(8px 8px 0 rgba(0,0,0,.22));}
+  .zg-head{font-family:'Press Start 2P',monospace;font-size:9px;color:#00796b;text-transform:uppercase;margin-bottom:8px;}
+  .zg-q{font-size:17px;font-weight:700;line-height:1.35;min-height:calc(1.35em * 3);color:var(--ink);}
+  .zg-q::after{content:'';display:inline-block;width:.5em;height:1em;background:#00bfa5;margin-left:3px;vertical-align:-2px;animation:zgCursor 1s steps(1) infinite;}
+  .zg-typing .zg-q::after{animation:none;}
+  .zg-link{display:inline-block;margin-top:8px;font-size:13.5px;font-weight:600;color:var(--ink);text-decoration:none;
+    background:linear-gradient(transparent 60%, var(--gold) 60%);}
+  .zg-link:hover{background:var(--gold);}
+  .zg-tag{font-weight:800;}
+  .zg-dots{display:flex;gap:6px;margin-top:10px;}
+  .zg-dots button{width:11px;height:11px;padding:0;border:2px solid var(--ink);background:#fff;cursor:pointer;}
+  .zg-dots button[aria-current="true"]{background:#00bfa5;}
+  .zg-pop .zg-bubble{animation:zgPop .28s steps(3);}
+  .zg-trail{position:relative;height:44px;z-index:1;}
+  .zg-trail span{position:absolute;background:#fff;border:3px solid var(--ink);}
+  .zg-trail span:nth-child(1){width:16px;height:16px;left:37%;top:0;}
+  .zg-trail span:nth-child(2){width:11px;height:11px;left:32%;top:20px;}
+  .zg-trail span:nth-child(3){width:7px;height:7px;left:28%;top:34px;}
+  .zg-dog{display:block;width:60%;height:auto;margin:-4px 0 0 0;image-rendering:pixelated;align-self:flex-start;}
+  .zg-qmark{position:absolute;left:9%;bottom:52%;font-family:'Press Start 2P',monospace;font-size:20px;color:#00bfa5;
+    text-shadow:3px 3px 0 var(--ink);animation:zgFloat 2.4s steps(4) infinite;}
+  .zg-badge{align-self:flex-start;margin:10px 0 0 4px;font-family:'Press Start 2P',monospace;font-size:8px;line-height:1.7;
+    background:var(--ink);color:var(--gold);padding:7px 10px;box-shadow:4px 4px 0 rgba(0,0,0,.25);}
+  @keyframes zgCursor{50%{opacity:0;}}
+  @keyframes zgPop{from{transform:scale(.94);}to{transform:scale(1);}}
+  @keyframes zgFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+
+  /* Botón 8-bit */
+  .btn-pix{display:inline-flex;align-items:center;gap:10px;font-family:'Press Start 2P',monospace;font-size:12px;line-height:1.4;
+    background:var(--ink);color:var(--gold);text-decoration:none;padding:16px 20px;
+    box-shadow:6px 6px 0 #00796b;transition:transform .08s, box-shadow .08s;}
+  .btn-pix:hover{transform:translate(2px,2px);box-shadow:4px 4px 0 #00796b;}
+  .btn-pix:active{transform:translate(6px,6px);box-shadow:0 0 0 #00796b;}
+
+  /* Aviso "Nuevo" en el hero del inicio */
+  .lab-pill{display:inline-flex;align-items:center;gap:10px;margin-bottom:20px;padding:6px 14px 6px 6px;
+    background:rgba(0,191,165,.12);border:1px solid rgba(0,191,165,.5);border-radius:50px;
+    color:var(--white);font-size:13.5px;font-weight:600;text-decoration:none;transition:background .2s;}
+  .lab-pill:hover{background:rgba(0,191,165,.24);}
+  .lab-pill .pix{font-size:8px;background:var(--gold);color:var(--blue-deep);padding:5px 8px;border-radius:50px;}
+  .lab-pill i{font-size:11px;color:var(--gold);}
+
+  /* Banda promocional de Rizkora Lab en el inicio */
+  .lab-promo{position:relative;background:var(--gold);color:var(--ink);padding:76px 0 80px;overflow:hidden;
+    background-image:radial-gradient(rgba(11,37,64,.09) 1.5px, transparent 1.6px);background-size:16px 16px;}
+  .lab-promo::before,.lab-promo::after{content:'';position:absolute;left:0;right:0;height:8px;
+    background:repeating-linear-gradient(90deg,var(--blue-deep) 0 16px,transparent 16px 32px);}
+  .lab-promo::before{top:0;} .lab-promo::after{bottom:0;}
+  .lab-promo-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
+  .lab-promo .pix-tag{display:inline-block;font-family:'Press Start 2P',monospace;font-size:10px;background:var(--ink);color:var(--gold);padding:8px 10px;margin-bottom:18px;}
+  .lab-promo h2{font-size:clamp(30px,4vw,48px);font-weight:800;line-height:1.08;margin-bottom:16px;max-width:17ch;}
+  .lab-promo-text > p{font-size:17px;color:#2a3a4c;max-width:56ch;margin-bottom:20px;}
+  .lab-promo-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;}
+  .lab-promo-chips li{font-size:13px;font-weight:600;background:#fff;border:2px solid var(--ink);padding:5px 10px;}
+  .lab-promo-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;}
+  .lab-promo-note{font-size:13.5px;font-weight:500;color:#2a3a4c;}
+  .lab-promo .ziggy-stage{margin:0 auto;}
+
+  @media (max-width:960px){
+    .lab-promo-inner{grid-template-columns:1fr;gap:28px;}
+    .lab-promo .ziggy-stage{max-width:400px;order:-1;}
+  }
+  @media (max-width:680px){
+    .ziggy-stage{max-width:360px;margin:0 auto;}
+    .zg-bubble{width:80%;}
+    .zg-q{font-size:15.5px;}
+    .lab-promo{padding:60px 0 64px;}
+    .btn-pix{font-size:10.5px;padding:14px 16px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .zg-q::after,.zg-qmark,.zg-pop .zg-bubble{animation:none;}
+  }

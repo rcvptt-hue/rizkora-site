@@ -19,10 +19,10 @@
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="../assets/css/site.css?v=20261205">
-<link rel="stylesheet" href="assets/lab.css?v=20261205">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261205b">
+<link rel="stylesheet" href="assets/lab.css?v=20261205b">
 </head>
 <body>
 
@@ -93,30 +93,17 @@
       <p class="lab-welcome" id="labWelcome" hidden></p>
     </div>
 
-    <div class="viz lab-map" aria-hidden="true">
-      <svg viewBox="0 0 460 400">
-        <g class="lab-grid">
-          <line x1="20" y1="80" x2="440" y2="80"/><line x1="20" y1="160" x2="440" y2="160"/>
-          <line x1="20" y1="240" x2="440" y2="240"/><line x1="20" y1="320" x2="440" y2="320"/>
-          <line x1="100" y1="20" x2="100" y2="380"/><line x1="200" y1="20" x2="200" y2="380"/>
-          <line x1="300" y1="20" x2="300" y2="380"/><line x1="400" y1="20" x2="400" y2="380"/>
-        </g>
-        <path class="lab-route" d="M78 318 C 140 318, 150 250, 200 236 S 270 220, 286 170 S 340 92, 392 86"/>
-        <g class="lab-stop s1"><circle cx="160" cy="268" r="7"/><text x="174" y="286">Crédito</text></g>
-        <g class="lab-stop s2"><circle cx="242" cy="222" r="7"/><text x="256" y="246">Semanas</text></g>
-        <g class="lab-stop s3"><circle cx="292" cy="158" r="7"/><text x="214" y="148">Retiro</text></g>
-        <g class="lab-stop s4"><circle cx="340" cy="104" r="7"/><text x="256" y="96">Ahorro</text></g>
-        <g class="lab-here">
-          <circle class="pulse" cx="78" cy="318" r="22"/>
-          <circle cx="78" cy="318" r="11"/>
-          <text x="46" y="358">Estás aquí</text>
-        </g>
-        <g class="lab-goal">
-          <line x1="392" y1="86" x2="392" y2="38"/>
-          <path d="M392 38 L426 48 L392 60 Z"/>
-          <text x="300" y="30">Hacia dónde vas</text>
-        </g>
-      </svg>
+    <div class="ziggy-stage" data-ziggy data-base="">
+      <div class="zg-bubble">
+        <p class="zg-head">Ziggy se pregunta…</p>
+        <p class="zg-q">¿Cómo me ven los bancos cuando pido un crédito?</p>
+        <a class="zg-link" href="#h-buro-credito">Averígualo: <span class="zg-tag">Buró de Crédito</span> →</a>
+        <div class="zg-dots" role="group" aria-label="Preguntas de Ziggy"><button type="button" aria-label="Pregunta 1"></button><button type="button" aria-label="Pregunta 2"></button><button type="button" aria-label="Pregunta 3"></button><button type="button" aria-label="Pregunta 4"></button><button type="button" aria-label="Pregunta 5"></button></div>
+      </div>
+      <div class="zg-trail" aria-hidden="true"><span></span><span></span><span></span></div>
+      <img class="zg-dog" src="../assets/img/ziggy-8bit.svg" width="320" height="376" alt="Ziggy, el perro de Rizkora, en versión 8-bit, pensando con la pata en la barbilla">
+      <span class="zg-qmark" aria-hidden="true">?</span>
+      <p class="zg-badge">ZIGGY · CHIEF EMOTIONAL OFFICER</p>
     </div>
   </div>
 </section>
@@ -351,6 +338,7 @@
 </script>
 <script src="assets/lab-config.js?v=20261205"></script>
 <script src="assets/lab-catalogo.js?v=20261205"></script>
-<script src="assets/lab.js?v=20261205"></script>
+<script src="assets/lab.js?v=20261205b"></script>
+<script src="../assets/js/ziggy.js?v=20261205"></script>
 </body>
 </html>
