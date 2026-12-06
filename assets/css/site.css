@@ -755,12 +755,28 @@
   .btn-pix:active{transform:translate(6px,6px);box-shadow:0 0 0 #00796b;}
 
   /* Aviso "Nuevo" en el hero del inicio */
-  .lab-pill{display:inline-flex;align-items:center;gap:10px;margin-bottom:20px;padding:6px 14px 6px 6px;
-    background:rgba(0,191,165,.12);border:1px solid rgba(0,191,165,.5);border-radius:50px;
-    color:var(--white);font-size:13.5px;font-weight:600;text-decoration:none;transition:background .2s;}
-  .lab-pill:hover{background:rgba(0,191,165,.24);}
-  .lab-pill .pix{font-size:8px;background:var(--gold);color:var(--blue-deep);padding:5px 8px;border-radius:50px;}
-  .lab-pill i{font-size:11px;color:var(--gold);}
+  .lab-pill{display:inline-grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;margin-bottom:26px;
+    max-width:480px;padding:12px 20px 12px 12px;background:var(--gold);color:var(--blue-deep);text-decoration:none;
+    border:3px solid var(--blue-deep);box-shadow:6px 6px 0 #00bfa5;transition:transform .1s, box-shadow .1s;
+    animation:labPillIn .6s .3s steps(4) both;}
+  .lab-pill:hover{transform:translate(2px,2px);box-shadow:4px 4px 0 #00bfa5;}
+  .lab-pill:active{transform:translate(6px,6px);box-shadow:0 0 0 #00bfa5;}
+  .lab-pill-ziggy{width:60px;height:48px;image-rendering:pixelated;background:var(--blue-deep);padding:2px;}
+  .lab-pill-body{display:flex;flex-direction:column;align-items:flex-start;line-height:1.25;}
+  .lab-pill-new{font-size:9px;background:var(--blue-deep);color:var(--gold);padding:4px 7px;margin-bottom:6px;animation:labNew 1.2s steps(1) infinite;}
+  .lab-pill-body strong{font-size:20px;font-weight:800;letter-spacing:-.01em;}
+  .lab-pill-body small{font-size:13.5px;font-weight:500;color:#2a3a4c;margin-top:3px;}
+  .lab-pill-arrow{font-size:18px;animation:labNudge 1.2s steps(3) infinite;}
+  @keyframes labPillIn{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:none;}}
+  @keyframes labNew{50%{background:#00bfa5;color:var(--blue-deep);}}
+  @keyframes labNudge{0%,100%{transform:translateX(0);}50%{transform:translateX(5px);}}
+  @media (max-width:680px){
+    .lab-pill{gap:10px;padding:10px 14px 10px 10px;}
+    .lab-pill-ziggy{width:50px;height:40px;}
+    .lab-pill-body strong{font-size:17px;}
+    .lab-pill-body small{font-size:12.5px;}
+  }
+  @media (prefers-reduced-motion:reduce){.lab-pill,.lab-pill-new,.lab-pill-arrow{animation:none;}}
 
   /* Banda promocional de Rizkora Lab en el inicio */
   .lab-promo{position:relative;background:var(--gold);color:var(--ink);padding:76px 0 80px;overflow:hidden;
