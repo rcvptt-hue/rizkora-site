@@ -1,0 +1,5 @@
+# GitHub Pages: no publicar archivos internos
+exclude:
+  - README.md
+  - docs/
+  - supabase/

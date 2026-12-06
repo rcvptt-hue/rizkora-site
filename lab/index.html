@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Rizkora Lab | Herramientas para entender tus finanzas y planear tu futuro</title>
+<meta name="description" content="Consulta tu Buró de Crédito, tus semanas cotizadas del IMSS, la calculadora de retiro de CONSAR, el simulador de cetesdirecto y la calculadora del IMSS para independientes, todo en un solo lugar y con contexto." />
+<link rel="canonical" href="https://rizkora.com/lab/" />
+<meta name="theme-color" content="#041e35" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_MX" />
+<meta property="og:site_name" content="Rizkora" />
+<meta property="og:title" content="Rizkora Lab | Entiende dónde estás. Decide hacia dónde quieres ir." />
+<meta property="og:description" content="Herramientas oficiales, explicadas con claridad, para conocer tu situación financiera y planear tu futuro." />
+<meta property="og:url" content="https://rizkora.com/lab/" />
+<meta property="og:image" content="https://rizkora.com/assets/img/og-rizkora.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261205">
+<link rel="stylesheet" href="assets/lab.css?v=20261205">
+</head>
+<body>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header>
+  <div class="wrap header-inner">
+    <a href="../index.html" class="logo-wrap">
+      <img src="../assets/img/logo.png" alt="Rizkora">
+      <div class="logo-tagline">Aliados estratégicos</div>
+    </a>
+
+    <nav aria-label="Principal">
+      <div class="nav-dropdown">
+        <a href="../index.html#servicios" class="nav-link">Servicios</a>
+        <div class="dropdown-menu">
+          <a href="../risk-protection.html"><i class="fas fa-shield-alt" style="color:var(--gold);margin-right:8px;"></i>Riesgos y Protección</a>
+          <a href="../growth-people.html"><i class="fas fa-compass" style="color:var(--gold);margin-right:8px;"></i>Liderazgo y Talento</a>
+          <a href="../bi-analytics.html"><i class="fas fa-chart-bar" style="color:var(--gold);margin-right:8px;"></i>Inteligencia de Negocios y Analítica</a>
+          <a href="../business-optimization.html"><i class="fas fa-cogs" style="color:var(--gold);margin-right:8px;"></i>Optimización de Negocios</a>
+        </div>
+      </div>
+      <a href="../index.html#empieza" class="nav-link">Empieza aquí</a>
+      <a href="../index.html#como-trabajamos" class="nav-link">Cómo trabajamos</a>
+      <a href="../index.html#equipo" class="nav-link">Equipo</a>
+      <a href="../workshops.html" class="nav-link">Talleres</a>
+      <a href="./" aria-current="page" class="nav-link">Lab</a>
+      <a href="../index.html#contacto" class="nav-link nav-cta">Cuéntanos tu caso</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="../index.html#para-ti">Para ti</a>
+  <a href="../index.html#para-empresas">Para tu empresa</a>
+  <a href="../index.html#empieza">Empieza aquí</a>
+  <a href="../index.html#como-trabajamos">Cómo trabajamos</a>
+  <a href="../index.html#equipo">Equipo</a>
+  <div class="mn-divider"></div>
+  <span class="mn-heading">Servicios</span>
+  <a href="../risk-protection.html" class="mn-sub">Riesgos y Protección</a>
+  <a href="../growth-people.html" class="mn-sub">Liderazgo y Talento</a>
+  <a href="../bi-analytics.html" class="mn-sub">Inteligencia de Negocios y Analítica</a>
+  <a href="../business-optimization.html" class="mn-sub">Optimización de Negocios</a>
+  <div class="mn-divider"></div>
+  <a href="../workshops.html">Talleres</a>
+  <a href="./" aria-current="page">Rizkora Lab</a>
+  <a href="../index.html#contacto" class="mn-cta">Cuéntanos tu caso</a>
+</div>
+
+<main>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero lab-hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="hero-kicker">Entiende dónde estás. Decide hacia dónde quieres ir.</p>
+      <h1>Rizkora <span class="gold">Lab</span></h1>
+      <p class="lab-sub">Herramientas para entender tus finanzas y planear tu futuro.</p>
+      <p class="hero-sub">Tomar mejores decisiones comienza por conocer tus opciones. Explora herramientas oficiales, consulta información y utiliza recursos que te ayuden a organizar tus finanzas, construir patrimonio y planear tu futuro.</p>
+      <div class="hero-btns">
+        <a href="#herramientas" class="btn-gold">Explorar herramientas <i class="fas fa-arrow-down"></i></a>
+        <a href="#recorrido" class="btn-outline">Empezar mi recorrido</a>
+      </div>
+      <p class="lab-welcome" id="labWelcome" hidden></p>
+    </div>
+
+    <div class="viz lab-map" aria-hidden="true">
+      <svg viewBox="0 0 460 400">
+        <g class="lab-grid">
+          <line x1="20" y1="80" x2="440" y2="80"/><line x1="20" y1="160" x2="440" y2="160"/>
+          <line x1="20" y1="240" x2="440" y2="240"/><line x1="20" y1="320" x2="440" y2="320"/>
+          <line x1="100" y1="20" x2="100" y2="380"/><line x1="200" y1="20" x2="200" y2="380"/>
+          <line x1="300" y1="20" x2="300" y2="380"/><line x1="400" y1="20" x2="400" y2="380"/>
+        </g>
+        <path class="lab-route" d="M78 318 C 140 318, 150 250, 200 236 S 270 220, 286 170 S 340 92, 392 86"/>
+        <g class="lab-stop s1"><circle cx="160" cy="268" r="7"/><text x="174" y="286">Crédito</text></g>
+        <g class="lab-stop s2"><circle cx="242" cy="222" r="7"/><text x="256" y="246">Semanas</text></g>
+        <g class="lab-stop s3"><circle cx="292" cy="158" r="7"/><text x="214" y="148">Retiro</text></g>
+        <g class="lab-stop s4"><circle cx="340" cy="104" r="7"/><text x="256" y="96">Ahorro</text></g>
+        <g class="lab-here">
+          <circle class="pulse" cx="78" cy="318" r="22"/>
+          <circle cx="78" cy="318" r="11"/>
+          <text x="46" y="358">Estás aquí</text>
+        </g>
+        <g class="lab-goal">
+          <line x1="392" y1="86" x2="392" y2="38"/>
+          <path d="M392 38 L426 48 L392 60 Z"/>
+          <text x="300" y="30">Hacia dónde vas</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ MÓDULOS ═══════════ -->
+<nav class="lab-modules" aria-label="Módulos de Rizkora Lab">
+  <div class="wrap">
+    <ul id="labModuleNav" class="lab-module-list"></ul>
+  </div>
+</nav>
+
+<!-- ═══════════ HERRAMIENTAS DEL MÓDULO ACTIVO ═══════════ -->
+<section class="paper lab-tools" id="herramientas">
+  <div class="wrap">
+    <div class="paper-head">
+      <div>
+        <span class="lab-eyebrow" id="labModuleName">Finanzas personales</span>
+        <h2 id="labModuleTitle">Conoce tu punto de partida</h2>
+      </div>
+      <p id="labModuleIntro">Para construir unas finanzas sanas, primero necesitamos entender dónde estamos. Conocer nuestra situación crediticia, laboral y financiera nos permite identificar oportunidades, tomar mejores decisiones y comenzar a planear nuestro futuro.</p>
+    </div>
+
+    <div class="lab-grid-cards" id="labCards">
+      <noscript>
+        <ul class="lab-noscript">
+          <li><a href="https://www.burodecredito.com.mx/personas-f%C3%ADsicas/productos/reporte-de-cr%C3%A9dito-especial/" target="_blank" rel="noopener noreferrer">Buró de Crédito: Consultar mi Reporte de Crédito</a></li>
+          <li><a href="https://serviciosdigitales.imss.gob.mx/semanascotizadas-web/" target="_blank" rel="noopener noreferrer">IMSS: Consultar mis semanas cotizadas</a></li>
+          <li><a href="https://www.consar.gob.mx/gobmx/aplicativo/calculadora/Calculadoras/" target="_blank" rel="noopener noreferrer">CONSAR: Calcular mi retiro</a></li>
+          <li><a href="https://www.cetesdirecto.com/calculadoras/" target="_blank" rel="noopener noreferrer">cetesdirecto: Simular mi inversión</a></li>
+          <li><a href="https://www.imss.gob.mx/personas-trabajadoras-independientes/calculadora" target="_blank" rel="noopener noreferrer">IMSS: Calcular mi incorporación como persona trabajadora independiente</a></li>
+        </ul>
+      </noscript>
+    </div>
+
+    <p class="lab-legal"><i class="fas fa-circle-info" aria-hidden="true"></i> Las herramientas anteriores pertenecen a sus respectivas instituciones. Rizkora no administra ni modifica sus resultados. Consulta las condiciones y términos de cada plataforma.</p>
+  </div>
+</section>
+
+<!-- ═══════════ RECORRIDO ═══════════ -->
+<section class="section mid lab-journey" id="recorrido">
+  <div class="wrap lab-journey-grid">
+    <div class="lab-journey-copy">
+      <span class="section-tag">Tu recorrido</span>
+      <h2 class="block-title">Ordena lo que vas descubriendo.</h2>
+      <p class="block-lead">Queremos ayudarte a entender mejor tu situación financiera y construir un recorrido que tenga sentido para tus objetivos.</p>
+      <ol class="lab-howto">
+        <li><strong>Te registras</strong> con tu nombre, correo y fecha de nacimiento.</li>
+        <li><strong>Confirmas tu WhatsApp</strong> con un código de seis dígitos.</li>
+        <li><strong>Avanzas a tu ritmo.</strong> Marcamos lo que ya consultaste para que retomes donde te quedaste.</li>
+      </ol>
+      <p class="lab-note">Puedes usar todas las herramientas sin registrarte. El registro solo sirve para guardar tu avance.</p>
+    </div>
+
+    <div class="lab-flow" id="labFlow" data-stage="cargando" aria-live="polite">
+
+      <!-- Estado: el backend aún no está configurado -->
+      <div class="lab-stage" data-for="inactivo" hidden>
+        <h3>El recorrido personalizado llega muy pronto.</h3>
+        <p>Mientras tanto, todas las herramientas de arriba ya están disponibles. Si quieres que revisemos juntos tus resultados, escríbenos.</p>
+        <a class="btn-submit lab-btn-link" href="https://wa.me/529991438208?text=Hola%2C%20vengo%20de%20Rizkora%20Lab%20y%20quiero%20revisar%20mis%20resultados." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Platicar con Rizkora</a>
+      </div>
+
+      <!-- Etapa 1: registro inicial -->
+      <form class="lab-stage" data-for="registro" id="formRegistro" novalidate hidden>
+        <h3>Empieza tu recorrido</h3>
+        <p class="lab-form-sub">Queremos ayudarte a entender mejor tu situación financiera y construir un recorrido que tenga sentido para tus objetivos.</p>
+
+        <div class="lab-privacy-short">
+          <p><strong>Aviso de privacidad (resumen).</strong> Rizkora usará tu nombre, correo, fecha de nacimiento y número de WhatsApp para crear tu cuenta en Rizkora Lab, confirmar que controlas ese número, guardar tu avance y enviarte información relacionada con tu recorrido. Si lo autorizas abajo, también para enviarte información de nuestros servicios. Consulta el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad completo</a>.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="fNombre">Nombre</label>
+          <input class="form-control" id="fNombre" name="nombre" type="text" autocomplete="name" maxlength="120" required>
+        </div>
+        <div class="form-group">
+          <label for="fEmail">Correo electrónico</label>
+          <input class="form-control" id="fEmail" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+        </div>
+        <div class="form-group">
+          <label for="fNacimiento">Fecha de nacimiento</label>
+          <input class="form-control" id="fNacimiento" name="fecha_nacimiento" type="date" autocomplete="bday" required>
+        </div>
+
+        <!-- Campo trampa para bots: las personas no lo ven -->
+        <div class="lab-hp" aria-hidden="true">
+          <label for="fEmpresa">Empresa</label>
+          <input id="fEmpresa" name="empresa" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <label class="lab-check">
+          <input type="checkbox" id="fPrivacidad" name="acepta_privacidad" required>
+          <span>He leído el <a href="aviso-de-privacidad.html" target="_blank" rel="noopener">aviso de privacidad</a> y acepto el tratamiento de mis datos para las finalidades necesarias de Rizkora Lab.</span>
+        </label>
+        <label class="lab-check">
+          <input type="checkbox" id="fComercial" name="acepta_comunicaciones">
+          <span><em>Opcional.</em> Quiero recibir información sobre servicios, promociones y contenidos de Rizkora. Puedes usar Rizkora Lab aunque no marques esta casilla.</span>
+        </label>
+
+        <div class="lab-turnstile" id="turnstileRegistro"></div>
+        <p class="lab-error" role="alert" hidden></p>
+        <button type="submit" class="btn-submit">Empezar mi recorrido <i class="fas fa-arrow-right"></i></button>
+      </form>
+
+      <!-- Etapa 2: WhatsApp -->
+      <form class="lab-stage" data-for="whatsapp" id="formWhatsapp" novalidate hidden>
+        <p class="lab-step">Paso 2 de 2</p>
+        <h3>Confirma tu WhatsApp</h3>
+        <p class="lab-form-sub">Antes de comenzar, necesitamos confirmar tu número de WhatsApp. Te enviaremos un código de verificación para validar que puedes recibir nuestros mensajes.</p>
+        <div class="lab-phone">
+          <div class="form-group">
+            <label for="fPais">País</label>
+            <select class="form-control" id="fPais" name="pais" autocomplete="tel-country-code"></select>
+          </div>
+          <div class="form-group">
+            <label for="fTelefono">Número de WhatsApp</label>
+            <input class="form-control" id="fTelefono" name="telefono" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10 dígitos" maxlength="20" required>
+          </div>
+        </div>
+        <p class="lab-error" role="alert" hidden></p>
+        <button type="submit" class="btn-submit">Enviar código <i class="fab fa-whatsapp"></i></button>
+        <button type="button" class="lab-link" data-action="reiniciar">Corregir mis datos</button>
+      </form>
+
+      <!-- Etapa 2b: código -->
+      <form class="lab-stage" data-for="codigo" id="formCodigo" novalidate hidden>
+        <p class="lab-step">Paso 2 de 2</p>
+        <h3>Escribe tu código</h3>
+        <p class="lab-form-sub">Te enviamos un código de seis dígitos por WhatsApp a <strong id="labPhoneMasked"></strong>. Vence en 5 minutos.</p>
+        <div class="form-group">
+          <label for="fCodigo">Código de verificación</label>
+          <input class="form-control lab-otp" id="fCodigo" name="codigo" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="\d{6}" maxlength="6" required>
+        </div>
+        <p class="lab-error" role="alert" hidden></p>
+        <button type="submit" class="btn-submit">Verificar y comenzar <i class="fas fa-check"></i></button>
+        <div class="lab-resend">
+          <span id="labResendTimer"></span>
+          <button type="button" class="lab-link" data-action="reenviar" hidden>Enviar un código nuevo</button>
+          <button type="button" class="lab-link" data-action="cambiar-numero">Cambiar número</button>
+        </div>
+      </form>
+
+      <!-- Recorrido activo -->
+      <div class="lab-stage" data-for="recorrido" hidden>
+        <p class="lab-step" id="labHello"></p>
+        <h3>Conoce tu punto de partida</h3>
+        <div class="lab-progress" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="Avance del recorrido">
+          <span class="lab-progress-bar" id="labProgressBar"></span>
+        </div>
+        <p class="lab-progress-txt" id="labProgressTxt"></p>
+        <p class="lab-hint" id="labHint" hidden></p>
+        <p class="lab-checklist-head">Marca lo que ya consultaste</p>
+        <ul class="lab-checklist" id="labChecklist"></ul>
+        <div class="lab-next">
+          <p><strong>¿Ya tienes tus resultados?</strong> Podemos revisarlos contigo y ayudarte a decidir qué sigue.</p>
+          <a class="lab-wa" href="https://wa.me/529991438208?text=Hola%2C%20vengo%20de%20Rizkora%20Lab%20y%20quiero%20revisar%20mis%20resultados." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Revisar mis resultados con Rizkora</a>
+        </div>
+        <button type="button" class="lab-link" data-action="salir">No soy yo / cerrar sesión</button>
+      </div>
+
+      <div class="lab-stage lab-loading" data-for="cargando"><i class="fas fa-circle-notch fa-spin" aria-hidden="true"></i> Cargando…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ LO QUE VIENE ═══════════ -->
+<section class="paper lab-next-modules" id="proximamente">
+  <div class="wrap">
+    <div class="paper-head">
+      <h2>Lo que viene en Rizkora Lab</h2>
+      <p>Estamos construyendo más herramientas para que pases de conocer tu situación a organizarla, hacerla crecer y protegerla.</p>
+    </div>
+    <div class="offers" id="labRoadmap"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="../assets/img/logo.png" alt="Rizkora" class="footer-logo-img">
+        <p class="footer-about-text">Firma de consultoría que ayuda a personas y empresas a tomar mejores decisiones sobre protección, personas, datos y operación.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/529991438208" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/rizkoramx/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+          <a href="mailto:contacto@rizkora.com" class="social-btn" aria-label="Correo"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="../risk-protection.html">Riesgos y Protección</a></li>
+          <li><a href="../growth-people.html">Liderazgo y Talento</a></li>
+          <li><a href="../bi-analytics.html">Inteligencia de Negocios y Analítica</a></li>
+          <li><a href="../business-optimization.html">Optimización de Negocios</a></li>
+          <li><a href="../workshops.html">Talleres</a></li>
+          <li><a href="./" aria-current="page">Rizkora Lab</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Mérida, Yucatán, México</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:contacto@rizkora.com">contacto@rizkora.com</a></div>
+        <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><a href="https://wa.me/529991438208">WhatsApp</a></div>
+        <div class="footer-contact-item"><i class="fas fa-user-lock"></i><a href="aviso-de-privacidad.html">Aviso de privacidad de Rizkora Lab</a></div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Rizkora. Todos los derechos reservados.</span>
+      <span>Mérida, Yucatán, México</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  toggle.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+<script src="assets/lab-config.js?v=20261205"></script>
+<script src="assets/lab-catalogo.js?v=20261205"></script>
+<script src="assets/lab.js?v=20261205"></script>
+</body>
+</html>

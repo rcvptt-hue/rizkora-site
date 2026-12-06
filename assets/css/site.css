@@ -699,3 +699,15 @@
     .cv{grid-template-columns:1fr;gap:16px;}
     .cv img{width:112px;height:112px;}
   }
+
+  /* Nav con Lab: evita que los enlaces se partan en pantallas medianas */
+  nav a.nav-link{white-space:nowrap;}
+  @media (max-width:1180px){
+    .logo-tagline{display:none;}
+    nav a.nav-link{padding:8px 10px;font-size:13.5px;}
+    .nav-cta{padding:9px 16px !important;}
+  }
+  @media (max-width:900px){
+    nav{display:none;}
+    .nav-toggle{display:block;}
+  }
